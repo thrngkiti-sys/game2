@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>ไร้ทางหนี</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== MENU ===== -->
+<div id="menu">
+  <h1>🎮 ไร้ทางหนี</h1>
+  <input id="playerNameInput" placeholder="ใส่ชื่อผู้เล่น" maxlength="12">
+  <button onclick="startGame()">▶ เริ่มเกม</button>
+
+  <p class="highscore">
+    🏆 คะแนนสูงสุด<br>
+    <span id="menuHighScore">0</span><br>
+    โดย <span id="menuHighName">-</span>
+  </p>
+  <p class="hint">ใช้ปุ่ม ← ↑ ↓ → เพื่อเล่น</p>
+</div>
+
+<!-- ===== GAME ===== -->
+<div id="game" style="display:none;">
+  <div id="status">
+    ผู้เล่น: <span id="playerName"></span> |
+    Score: <span id="score"></span> |
+    Level: <span id="level"></span> |
+    High: <span id="high"></span>
+  </div>
+
+  <canvas id="gameCanvas" width="500" height="500"></canvas>
+
+  <div id="controls">
+    Difficulty:
+    <select id="difficultySelect">
+      <option value="easy">ง่าย</option>
+      <option value="normal" selected>ปกติ</option>
+      <option value="hard">ยาก</option>
+    </select>
+  </div>
+
+  <button onclick="backToMenu()">⏮ กลับเมนู</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
